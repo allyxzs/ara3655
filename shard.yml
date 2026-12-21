@@ -1,0 +1,10 @@
+name: ara3655
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Neighborhoods & Districts Route Planner — plans a route over district walks from your own distance and pace: moving time, stops and overall pace (no external map or navigation) (ARA 3655, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3655:
+    main: src/main.cr
